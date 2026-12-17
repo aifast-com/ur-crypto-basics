@@ -59,11 +59,11 @@ Each activated Tron account gets 600 free Bandwidth, refilled gradually over 24 
 
 ### First send to a brand-new Tron address
 
-Sending TRX to a Tron address that has never been used activates it, and the sender pays an account creation fee, currently 1 TRX on Mainnet.
+Sending TRX to a Tron address that has never been used activates it: transfer TRX or a TRC-10 token from an existing account, and on Mainnet the sender pays an account creation fee of 1 TRX.
 
 - **Official page:** [https://developers.tron.network/docs/account](https://developers.tron.network/docs/account)
-- **The page says:** “Send any amount of TRX or a TRC-10 token from an existing account to the new address” / “The sender pays the account creation fee, currently 1 TRX on Mainnet.”
-- **Checked:** 2026-12-13
+- **The page says:** “There are two activation paths: Standard activation — Transfer TRX or TRC-10 tokens from an existing account to the new address, or call wallet/createaccount.” / “On Mainnet, the sender pays an account creation fee of 1 TRX. Standard activation cannot use free Bandwidth.”
+- **Checked:** 2026-12-17
 
 ### Real USDT on Tron has one contract address
 
@@ -129,5 +129,53 @@ Coins.ph asks scam victims to report through the Coins app or its contact form w
 - **Official page:** [https://support.coins.ph/hc/en-us/articles/115000045622-Reporting-scam-or-fraudulent-activity](https://support.coins.ph/hc/en-us/articles/115000045622-Reporting-scam-or-fraudulent-activity)
 - **The page says:** “Message us immediately through the Coins app or fill out our contact form” / “You can also call us at our helpline: 882-26467 (882-COINS).” / “giving you an update within 2 business days” / “PNP Anti-Cybercrime Group” / “NBI Cybercrime Division”
 - **Checked:** 2026-12-13
+
+### Pakistan: every VASP needs a formal licence
+
+All Virtual Asset Service Providers must obtain a formal license before offering services in Pakistan; applications go through the PVARA portal, which covers the Regulatory Sandbox, No Objection Certificates and VASP Licences.
+
+- **Official page:** [https://pvara.gov.pk/](https://pvara.gov.pk/)
+- **The page says:** “All Virtual Asset Service Providers must obtain a formal license before offering services in Pakistan.” / “Applications are made through the PVARA application portal, which covers the Regulatory Sandbox, No Objection Certificates and VASP Licences.”
+- **Checked:** 2026-12-17
+
+### Pakistan: Virtual Assets Act, 2026 creates PVARA
+
+The Virtual Assets Act, 2026 establishes PVARA as Pakistan's independent federal regulator: a dedicated authority licensing, supervising and regulating Virtual Assets and Virtual Asset Service Providers. The framework was promulgated as an Ordinance in July 2025 and as an Act in March 2026.
+
+- **Official page:** [https://pvara.gov.pk/about](https://pvara.gov.pk/about)
+- **The page says:** “In March 2026, the Government of Pakistan introduced a new legal framework to regulate the growing virtual-asset ecosystem. The Virtual Assets Act, 2026 establishes a dedicated authority responsible for licensing, supervising and regulating Virtual Assets (VAs) and Virtual Asset Service Providers (VASPs) operating in the country.” / “Promulgation of Ordinance July 2025 Promulgation of Act March 2026”
+- **Checked:** 2026-12-17
+
+### Pakistan: transitional VASPs had until September 5, 2026
+
+Transitional Persons — operating since March 5, 2026 or before — must submit a NOC application by September 5, 2026 or cease operations, as required under Section 70 of the Virtual Assets Act, 2026.
+
+- **Official page:** [https://pvara.gov.pk/](https://pvara.gov.pk/)
+- **The page says:** “Transitional Persons — Operating since March 5, 2026 or before, must submit NOC application by September 5, 2026 or cease operations, as required under Section 70 of the Virtual Assets Act, 2026”
+- **Checked:** 2026-12-17
+
+### PVARA grievance portal: 2 business days to acknowledge, 30-60 days to investigate
+
+PVARA's complaint portal takes reports of suspected fraud, unlicensed VASPs and service-provider misconduct: initial acknowledgment is sent within 2 business days, full investigation may take 30-60 days, complaints are confidential and get a reference number for tracking.
+
+- **Official page:** [https://pvara.gov.pk/complaints](https://pvara.gov.pk/complaints)
+- **The page says:** “Initial acknowledgment is sent within 2 business days. Full investigation may take 30-60 days depending on complexity.” / “Yes, all complaints are treated with strict confidentiality.” / “you will receive a complaint reference number that can be used to track the status of your complaint”
+- **Checked:** 2026-12-17
+
+### PVARA: NOCs granted to Binance and HTX
+
+PVARA announced on December 12, 2025 that it granted no objection certificates (NOCs) to major global cryptocurrency exchanges including Binance and HTX.
+
+- **Official page:** [https://pvara.gov.pk/news](https://pvara.gov.pk/news)
+- **The page says:** “The Pakistan Virtual Assets Regulatory Authority (PVARA) announced that it has granted no objection certificates (NOCs) to major global cryptocurrency exchanges including Binance and HTX.” / “December 12, 2025”
+- **Checked:** 2026-12-17
+
+### FBR: fraudulent emails warning taxpayers
+
+Pakistan's Federal Board of Revenue (FBR) cautions taxpayers on its homepage: beware of fraudulent emails — FBR warns against spammers and scammers.
+
+- **Official page:** [https://www.fbr.gov.pk/](https://www.fbr.gov.pk/)
+- **The page says:** “Beware of fraudulent emails - FBR cautions taxpayers against spammers/scammers!”
+- **Checked:** 2026-12-17
 
 درستیاں اور اپڈیٹس:[چینل جوائن کریں](https://t.me/usdt_pk_guide)
