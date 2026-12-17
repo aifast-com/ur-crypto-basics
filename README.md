@@ -14,7 +14,7 @@ Tether issues USDT on several blockchains, including Tron (TRC20), Ethereum (ERC
 
 - **Official page:** [https://tether.to/en/supported-protocols/](https://tether.to/en/supported-protocols/)
 - **The page says:** “TETHER tokens exist on multiple blockchains” / “TRC20 Token via Tron Blockchain” / “ERC20 Token via Ethereum Blockchain” / “Solana Token via Solana Blockchain” / “Ton Jetton via Ton Blockchain”
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-17
 
 ### Wrong network = money at risk
 
@@ -22,7 +22,7 @@ Coins.ph warns that sending a token over a network it does not support can fail 
 
 - **Official page:** [https://support.coins.ph/hc/en-us/articles/16825824904473-Supported-Tokens-and-Networks-on-Coins-ph](https://support.coins.ph/hc/en-us/articles/16825824904473-Supported-Tokens-and-Networks-on-Coins-ph)
 - **The page says:** “Sending unsupported tokens or using an unsupported network may result in failed transactions or permanent loss of funds.” / “Sending unsupported tokens will result in loss of funds as they cannot be recovered.”
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-17
 
 ### What a Tron (TRC20) address looks like
 
@@ -30,7 +30,7 @@ A Tron wallet address as shown in wallets is 34 characters long and starts with 
 
 - **Official page:** [https://developers.tron.network/docs/account](https://developers.tron.network/docs/account)
 - **The page says:** “Base58Check — 34 characters starting with T”
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-17
 
 ### No undo button
 
@@ -38,7 +38,7 @@ Coins.ph: once a crypto transaction is sent it is irreversible, and transactions
 
 - **Official page:** [https://support.coins.ph/hc/en-us/articles/900005937126-How-to-Send-Crypto-from-your-Coins-Wallet](https://support.coins.ph/hc/en-us/articles/900005937126-How-to-Send-Crypto-from-your-Coins-Wallet)
 - **The page says:** “Once a transaction is sent, it is irreversible.” / “No, transactions in general are irreversible once confirmed.”
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-17
 
 ### Sending USDT on Tron burns TRX unless you have Energy
 
@@ -47,7 +47,7 @@ On Tron, a TRC-20 token such as USDT is a smart contract, and every smart contra
 - **Official page:** [https://developers.tron.network/docs/resource-model](https://developers.tron.network/docs/resource-model)
 - **Also:** [https://developers.tron.network/docs/trc20](https://developers.tron.network/docs/trc20)
 - **The page says:** “Any smart contract implementing the required functions and events qualifies as a TRC-20 token” / “Smart contract calls additionally consume Energy.” / “Energy has no free quota — accounts must either stake (or receive delegated) TRX to obtain it, or rely on the TRX-burn fallback.”
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-17
 
 ### Plain TRX sends can be free
 
@@ -55,7 +55,7 @@ Each activated Tron account gets 600 free Bandwidth, refilled gradually over 24 
 
 - **Official page:** [https://developers.tron.network/docs/resource-model](https://developers.tron.network/docs/resource-model)
 - **The page says:** “each activated account receives an allowance of 600 free Bandwidth. After use, the available allowance replenishes gradually over 24 hours and can be used again.” / “Energy has no free quota”
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-17
 
 ### First send to a brand-new Tron address
 
@@ -71,7 +71,7 @@ Tether lists one contract for USDT on Tron: TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t. 
 
 - **Official page:** [https://tether.to/en/supported-protocols/](https://tether.to/en/supported-protocols/)
 - **The page says:** “USD₮ contract address: https://tronscan.org/\#/token20/TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t”
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-17
 
 ### Nobody legit asks for your codes
 
@@ -80,7 +80,7 @@ Coins.ph says it and its employees will never ask for your password or OTP codes
 - **Official page:** [https://support.coins.ph/hc/en-us/articles/360000221102-How-to-spot-phishing-emails](https://support.coins.ph/hc/en-us/articles/360000221102-How-to-spot-phishing-emails)
 - **Also:** [https://support.coins.ph/hc/en-us/articles/202408060](https://support.coins.ph/hc/en-us/articles/202408060)
 - **The page says:** “Coins.ph and its employees will NEVER ask for your password, OTP codes, and other personal information through email, text, or call.” / “should never be shared with anyone under any circumstances”
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-17
 
 ### Treat a send like handing over cash
 
@@ -88,7 +88,7 @@ Coins.ph tells users to treat online transactions like cash payments and not to 
 
 - **Official page:** [https://support.coins.ph/hc/en-us/articles/215996477](https://support.coins.ph/hc/en-us/articles/215996477)
 - **The page says:** “Treat online transactions like cash payments. Do not send money to someone you do not know or trust.” / “We will not be able to revert the payment and return your funds since it works like virtual cash.”
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-17
 
 ### Fake "task" jobs paid in USDT
 
@@ -96,7 +96,7 @@ Coins.ph warns about easy work-from-home offers (liking videos, rating products)
 
 - **Official page:** [https://www.coins.ph/en-ph/blog/user-advisory-coins-ph-urges-vigilance-against-fraudulent-schemes-as-yearly-scam-losses-for-filipinos-reach-billions](https://www.coins.ph/en-ph/blog/user-advisory-coins-ph-urges-vigilance-against-fraudulent-schemes-as-yearly-scam-losses-for-filipinos-reach-billions)
 - **The page says:** “such as liking videos or rating products, arrive through Viber, Telegram or social media” / “often in the stablecoin USDT” / “asks for deposits to unlock bigger tasks” / “the promised earnings can never be withdrawn” / “A real job pays you; it never asks you to pay to keep working.”
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-17
 
 ### Fake Coins.ph representatives
 
@@ -104,7 +104,7 @@ Coins.ph says its official representatives do not use personal accounts and will
 
 - **Official page:** [https://support.coins.ph/hc/en-us/articles/4540118969625-How-to-spot-fake-Coins-ph-representatives](https://support.coins.ph/hc/en-us/articles/4540118969625-How-to-spot-fake-Coins-ph-representatives)
 - **The page says:** “Official representatives do not use personal accounts.” / “Legitimate representatives will never ask you to pay to a personal account.” / “Official Coins.ph URLs should start with "https://coins.ph/" or "https://pro.coins.ph/".” / “Ensure emails come from addresses ending in "@coins.ph".”
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-17
 
 ### "Guaranteed" returns are a Ponzi sign
 
@@ -112,7 +112,7 @@ Coins.ph warns that Ponzi schemes generally offer high "guaranteed" returns of 2
 
 - **Official page:** [https://support.coins.ph/hc/en-us/articles/900001974003-How-to-spot-an-investment-scheme](https://support.coins.ph/hc/en-us/articles/900001974003-How-to-spot-an-investment-scheme)
 - **The page says:** “Ponzi schemes generally offer high "guaranteed" returns of 20% or more per week or per month.” / “All investments carry a certain level of risk” / “ask for their BIR registration and SEC secondary license” / “Payments are made to individuals instead of business accounts”
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-17
 
 ### Cloud mining contracts need SEC registration
 
@@ -120,7 +120,7 @@ The Securities and Exchange Commission (SEC) has concluded that cloud mining con
 
 - **Official page:** [https://support.coins.ph/hc/en-us/articles/360000042901-Are-cloud-mining-contracts-safe](https://support.coins.ph/hc/en-us/articles/360000042901-Are-cloud-mining-contracts-safe)
 - **The page says:** “concluding that they are securities and investment contracts” / “firms offering such contracts require proper registration with the SEC” / “Coins.ph does not endorse or is affiliated in any way with such activities or products”
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-17
 
 ### Where to report a crypto scam
 
@@ -128,7 +128,7 @@ Coins.ph asks scam victims to report through the Coins app or its contact form w
 
 - **Official page:** [https://support.coins.ph/hc/en-us/articles/115000045622-Reporting-scam-or-fraudulent-activity](https://support.coins.ph/hc/en-us/articles/115000045622-Reporting-scam-or-fraudulent-activity)
 - **The page says:** “Message us immediately through the Coins app or fill out our contact form” / “You can also call us at our helpline: 882-26467 (882-COINS).” / “giving you an update within 2 business days” / “PNP Anti-Cybercrime Group” / “NBI Cybercrime Division”
-- **Checked:** 2026-12-13
+- **Checked:** 2026-12-17
 
 ### Pakistan: every VASP needs a formal licence
 
@@ -176,6 +176,86 @@ Pakistan's Federal Board of Revenue (FBR) cautions taxpayers on its homepage: be
 
 - **Official page:** [https://www.fbr.gov.pk/](https://www.fbr.gov.pk/)
 - **The page says:** “Beware of fraudulent emails - FBR cautions taxpayers against spammers/scammers!”
+- **Checked:** 2026-12-17
+
+### PVARA: KYC, monitoring and suspicious-activity reporting (FATF)
+
+PVARA's homepage, under consumer protection: VASPs must verify customer identities (KYC), monitor transactions, maintain records and report suspicious activity, aligning Pakistan with international FATF standards.
+
+- **Official page:** [https://pvara.gov.pk/](https://pvara.gov.pk/)
+- **The page says:** “VASPs must verify customer identities (KYC), monitor transactions, maintain records, and report suspicious activity aligning Pakistan with international FATF standards”
+- **Checked:** 2026-12-17
+
+### PVARA: penalties, license suspension and legal action
+
+PVARA lists its enforcement powers: authority to impose penalties, suspend licenses and take legal action against non-compliant or unauthorized operators.
+
+- **Official page:** [https://pvara.gov.pk/](https://pvara.gov.pk/)
+- **The page says:** “Authority to impose penalties, suspend licenses, and take legal action against non-compliant or unauthorized operators”
+- **Checked:** 2026-12-17
+
+### PVARA: licensee operational and security standards
+
+PVARA requires licensees to follow strict operational and security standards: safeguarding customer funds, robust cybersecurity, clear disclosures and transparent business practices.
+
+- **Official page:** [https://pvara.gov.pk/](https://pvara.gov.pk/)
+- **The page says:** “Licensees must follow strict operational and security standards safeguarding customer funds, maintaining robust cybersecurity, providing clear disclosures, and ensuring transparent business practices”
+- **Checked:** 2026-12-17
+
+### PVARA: two licensing tracks (sandbox and NOC)
+
+PVARA's licensing paths: Track A (Sandbox to Licence) is for firms testing an innovative product under supervision before seeking a Licence; Track B (NOC to Licence) is for firms incorporating a licensed entity in Pakistan.
+
+- **Official page:** [https://pvara.gov.pk/](https://pvara.gov.pk/)
+- **The page says:** “Track A Sandbox to Licence For firms testing an innovative product under supervision before seeking a Licence” / “Track B NOC to Licence For firms incorporating a licensed entity in Pakistan”
+- **Checked:** 2026-12-17
+
+### PVARA: ECC approves Rs800m grant (September 25, 2025)
+
+PVARA notice dated September 25, 2025: the Economic Coordination Committee (ECC) approves an Rs800 million technical supplementary grant for PVARA to strengthen institutional capacity and develop the regulatory framework for virtual assets.
+
+- **Official page:** [https://pvara.gov.pk/](https://pvara.gov.pk/)
+- **The page says:** “ECC Approves Rs800m Grant for Virtual Asset Regulator PVARA The Economic Coordination Committee approves Rs800 million Technical Supplementary Grant for PVARA to strengthen institutional capacity and develop regulatory framework for virtual assets. September 25, 2025”
+- **Checked:** 2026-12-17
+
+### FBR: helpline numbers and hours
+
+FBR's homepage lists its helplines: National 051 111 772 772 (Monday to Friday, 08:00 a.m to 11:30 p.m), International 0092 51 111 772 772, and an exclusive line for females 051 9107025 (Monday to Friday, 08:00 a.m to 04:00 p.m).
+
+- **Official page:** [https://www.fbr.gov.pk/](https://www.fbr.gov.pk/)
+- **The page says:** “Helpline Monday to Friday: 08:00 a.m to 11:30 p.m National: 051 111 772 772 International: 0092 51 111 772 772 Exclusive Line for Females: 051 9107025 Monday to Friday: 08:00 a.m to 04:00 p.m”
+- **Checked:** 2026-12-17
+
+### FBR: AI assistant (Urdu live chat) relaunched
+
+FBR's homepage announces that the FBR AI ASSISTANT — live chat with a chatbot, in Urdu — has been relaunched.
+
+- **Official page:** [https://www.fbr.gov.pk/](https://www.fbr.gov.pk/)
+- **The page says:** “"FBR AI ASSISTANT" (LIVE CHAT WITH CHATBOT) has been relaunched”
+- **Checked:** 2026-12-17
+
+### FBR: declaration-of-assets platform live for public servants
+
+FBR's homepage: the digital platform for filing of declaration of assets by public servants is live.
+
+- **Official page:** [https://www.fbr.gov.pk/](https://www.fbr.gov.pk/)
+- **The page says:** “The digital platform for filing of declaration of assets by public servants is live”
+- **Checked:** 2026-12-17
+
+### FBR: new digital invoicing system for PSID
+
+FBR launched a new digital invoicing system for generation/creation of PSID; the iris.fbr.gov.pk/payment link may be used by taxpayers.
+
+- **Official page:** [https://www.fbr.gov.pk/](https://www.fbr.gov.pk/)
+- **The page says:** “FBR Launches new Digital Invoicing System For generation/creation of PSID”
+- **Checked:** 2026-12-17
+
+### FBR: 236C/236K desk for overseas Pakistanis
+
+FBR offers tax services and guidance for overseas Pakistanis on property transactions under Sections 236C & 236K, with a special facilitation desk.
+
+- **Official page:** [https://www.fbr.gov.pk/](https://www.fbr.gov.pk/)
+- **The page says:** “Tax Services & Guidance for Overseas Pakistanis on Property Transactions (Sections 236C & 236K)” / “Special Facilitation Desk for Overseas Pakistanis”
 - **Checked:** 2026-12-17
 
 درستیاں اور اپڈیٹس:[چینل جوائن کریں](https://t.me/usdt_pk_guide)
