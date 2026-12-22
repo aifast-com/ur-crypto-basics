@@ -4,7 +4,7 @@
 
 حدود بدلتی رہتی ہیں؛ یہ فہرست ہفتہ وار دوبارہ جانچی جاتی ہے۔
 
-ہم ہفتہ وار دوبارہ جانچتے ہیں؛ تبدیلیاں Telegram چینل پر آتی ہیں:[USDT Pakistan Guide](https://t.me/usdt_pk_guide)
+ہم ہفتہ وار دوبارہ جانچتے ہیں؛ تبدیلیاں Telegram چینل پر آتی ہیں:[USDT Pakistan Guide](https://t.me/+5qmNxm6jKDk5Y2Y1)
 
 ## حالیہ تبدیلیاں (سرکاری changelog)
 
@@ -258,4 +258,44 @@ FBR offers tax services and guidance for overseas Pakistanis on property transac
 - **The page says:** “Tax Services & Guidance for Overseas Pakistanis on Property Transactions (Sections 236C & 236K)” / “Special Facilitation Desk for Overseas Pakistanis”
 - **Checked:** 2026-12-17
 
-درستیاں اور اپڈیٹس:[چینل جوائن کریں](https://t.me/usdt_pk_guide)
+### Pakistan: two VAS regulation sets, notified August 21, 2026
+
+PVARA FAQ: the Authority has made two sets of regulations under section 68 of the Virtual Assets Act, 2026 — the Pakistan Virtual Asset Services Regulations, 2026 and the Pakistan Virtual Asset Services Activity Specific Regulations, 2026 — both notified on August 21, 2026, in force from the date of their gazette notification.
+
+- **Official page:** [https://pvara.gov.pk/faq](https://pvara.gov.pk/faq)
+- **The page says:** “The Authority has made two sets of regulations under section 68 of the Virtual Assets Act, 2026: the Pakistan Virtual Asset Services Regulations, 2026 (the "Services Regulations") notified on August 21, 2026” / “The Regulations come into force on the date of their gazette notification i.e. on August 21, 2026.”
+- **Checked:** 2026-12-18
+
+### Pakistan: a PVARA listing is not an endorsement of the coin
+
+PVARA FAQ: "Does PVARA approve, endorse or guarantee any virtual asset? No." An exchange may list a virtual asset that is not restricted or prohibited and meets the exchange's own published listing standards; a notification made to the Authority in connection with a listing does not constitute approval, and the exchange remains fully responsible for the listing decision. PVARA may still direct a licensee to suspend, restrict or cease activity around a virtual asset.
+
+- **Official page:** [https://pvara.gov.pk/faq](https://pvara.gov.pk/faq)
+- **The page says:** “Does PVARA approve, endorse or guarantee any virtual asset? No.” / “Any notification made to the Authority in connection with a listing does not constitute approval of the virtual asset, and the Exchange remains fully responsible for its listing decision.” / “The Authority may nevertheless direct a licensee to suspend, restrict or cease a specified activity in relation to a virtual asset where necessary to advance the objectives in section 9(1) of the Act.”
+- **Checked:** 2026-12-18
+
+### Pakistan: Schedule I licence categories
+
+PVARA licensing page: the Virtual Assets Act, 2026 sets out the licence categories in Schedule I, and an applicant may apply for one or more — Advisory Services, Broker-Dealer Services, Custody Services, Exchange Services, Lending and Borrowing Services, Virtual Asset Derivatives Services, Management and Investment Services, Transfer and Settlement Services, Asset-Referenced Token Issuance, Fiat-Referenced Token Issuance, and Mining Related Virtual Asset Services. Applicants must be a company registered in Pakistan under the Companies Act 2017, meet minimum paid-up capital per category, and pass fit and proper tests for directors and key personnel.
+
+- **Official page:** [https://pvara.gov.pk/licensing](https://pvara.gov.pk/licensing)
+- **The page says:** “The Virtual Assets Act, 2026 sets out the Licence Categories below in Schedule I. An applicant may apply for one or more of them.” / “Advisory Services Advising on virtual assets, including investment advice, portfolio composition and the merits of particular virtual assets. Broker-Dealer Services Receiving and transmitting orders, and dealing in virtual assets on own account or on behalf of clients. Custody Services Safekeeping, holding or controlling virtual assets, or the means of access to them, on behalf of clients. Exchange Services Operating a platform for the exchange of virtual assets for fiat currency or for other virtual assets.” / “Fiat-Referenced Token Issuance Services Issuing tokens that purport to maintain a stable value by reference to a single fiat currency.” / “Legal Entity Registration Applicant must be a company registered in Pakistan under the Companies Act 2017.” / “Minimum Capital Requirements Meet prescribed minimum paid-up capital requirements based on license category.” / “Fit and Proper Test Directors and key personnel must pass fit and proper criteria including background checks.”
+- **Checked:** 2026-12-18
+
+### Pakistan: 10-year record keeping, SARs to the FMU
+
+PVARA's legal framework page: licensed VASPs must verify customer identities before onboarding, run real-time transaction monitoring, screen against sanctions lists, maintain records of all transactions and customer information for a minimum of 10 years, and report suspicious transactions or activities to the Financial Monitoring Unit (FMU).
+
+- **Official page:** [https://pvara.gov.pk/regulations](https://pvara.gov.pk/regulations)
+- **The page says:** “Record Keeping Maintain comprehensive records of all transactions and customer information for a minimum of 10 years.” / “Suspicious Activity Reporting Report any suspicious transactions or activities to the Financial Monitoring Unit (FMU) immediately.” / “Transaction Monitoring Implement real-time transaction monitoring systems to detect suspicious patterns and unusual activities.”
+- **Checked:** 2026-12-18
+
+### Pakistan: announced VAS pilots need PVARA's prior authorization
+
+PVARA Advisory PVARA/ADV/001/2026 (April 26, 2026): any agreement or announced pilot that results in, or directly enables, the provision of Virtual Asset Services requires prior authorization from PVARA; public announcements of MoUs, pilots or stablecoin partnerships without prior engagement with PVARA may give rise to regulatory, reputational and FATF compliance risks, including that the activity may not lawfully proceed. PVARA points to the Regulatory Sandbox, No-Action Relief Letters or the NOC process.
+
+- **Official page:** [https://pvara.gov.pk/advisories/virtual-asset-announcements-and-activities](https://pvara.gov.pk/advisories/virtual-asset-announcements-and-activities)
+- **The page says:** “Reference No.: PVARA/ADV/001/2026 Date: April 26, 2026” / “Any agreement or announced pilot that results in, or directly enables, the provision of such services requires prior authorization from PVARA.” / “Public announcements of such initiatives without prior engagement with PVARA may give rise to regulatory, reputational, and FATF compliance risks, including the possibility that the proposed activity may not lawfully proceed.” / “should engage early with PVARA through the Regulatory Sandbox, No-Action Relief Letters, or the No Objection Certificate (NOC) process, and to seek prior authorization.”
+- **Checked:** 2026-12-18
+
+درستیاں اور اپڈیٹس:[چینل جوائن کریں](https://t.me/+5qmNxm6jKDk5Y2Y1)
