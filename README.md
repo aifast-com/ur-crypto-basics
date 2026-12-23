@@ -298,4 +298,68 @@ PVARA Advisory PVARA/ADV/001/2026 (April 26, 2026): any agreement or announced p
 - **The page says:** “Reference No.: PVARA/ADV/001/2026 Date: April 26, 2026” / “Any agreement or announced pilot that results in, or directly enables, the provision of such services requires prior authorization from PVARA.” / “Public announcements of such initiatives without prior engagement with PVARA may give rise to regulatory, reputational, and FATF compliance risks, including the possibility that the proposed activity may not lawfully proceed.” / “should engage early with PVARA through the Regulatory Sandbox, No-Action Relief Letters, or the No Objection Certificate (NOC) process, and to seek prior authorization.”
 - **Checked:** 2026-12-18
 
+### Pakistan: who must hold a PVARA licence
+
+PVARA FAQ: no person may, by way of business, engage in or hold themselves out as engaging in any Virtual Asset Service in or from Pakistan unless they are a company incorporated in Pakistan for that purpose and hold a valid licence from the Authority for the relevant category — and an activity counts as carried on "in or from Pakistan" where it targets, solicits, promotes to, or onboards persons in Pakistan, including through marketing or PKR payment rails.
+
+- **Official page:** [https://pvara.gov.pk/faq](https://pvara.gov.pk/faq)
+- **The page says:** “No person may, by way of business, engage in or hold themselves out as engaging in any Virtual Asset Service in or from Pakistan unless that person is a company incorporated under the Companies Act, 2017” / “An activity may be regarded as carried on "in or from Pakistan" where it targets, solicits, promotes to, or onboards persons in Pakistan”
+- **Checked:** 2026-12-23
+
+### Pakistan: one licence category does not cover another
+
+PVARA FAQ: a licence authorizes only the categories of Virtual Asset Services expressly specified in it; a licensee may not use one category to carry on an activity falling within another, and where a product combines features of more than one category it must obtain licences for all of them.
+
+- **Official page:** [https://pvara.gov.pk/faq](https://pvara.gov.pk/faq)
+- **The page says:** “A license authorizes only those categories of Virtual Asset Services expressly specified in it.” / “A licensee may not rely on one License Category to carry on an activity falling within another and may not structure or operate its business so as to circumvent the requirements applicable to another category.”
+- **Checked:** 2026-12-23
+
+### Pakistan: minimum paid-up capital per licence category
+
+PVARA FAQ: Schedule I of the Services Regulations sets minimum paid-up capital in PKR — Advisory Services 15,000,000; Broker-Dealer Services 75,000,000; Custody Services, Virtual Asset Management and Investment Services, and Virtual Asset Transfer and Settlement Services 200,000,000 each; Fiat-Referenced Token Issuance 300,000,000.
+
+- **Official page:** [https://pvara.gov.pk/faq](https://pvara.gov.pk/faq)
+- **The page says:** “Schedule I to the Services Regulations sets the minimum paid-up capital as follows (all figures in PKR)” / “Advisory Services 15,000,000 Broker-Dealer Services 75,000,000 Custody Services 200,000,000 Virtual Asset Management and Investment Services 200,000,000 Virtual Asset Transfer and Settlement Services 200,000,000 Fiat-Referenced Token Issuance Services 300,000,000”
+- **Checked:** 2026-12-23
+
+### Pakistan: pure mining needs no licence; mining with customer funds does
+
+PVARA FAQ: pure virtual-asset mining by itself is not a licensed activity (section 37(2) of the Act), but mining operations involving customer assets or funds, or otherwise providing services to third parties on a professional basis within the licensed categories, are treated as Virtual Asset Services and require licensing.
+
+- **Official page:** [https://pvara.gov.pk/faq](https://pvara.gov.pk/faq)
+- **The page says:** “Pure virtual asset mining, by itself, does not constitute a Virtual Asset Service requiring a license, in accordance with section 37(2) of the Act.” / “mining operations involving customer assets or customer funds, or otherwise involving the provision of services to third parties on a professional basis within the categories of Virtual Asset Services, are treated as Virtual Asset Services and require licensing.”
+- **Checked:** 2026-12-23
+
+### Pakistan: NOC decision in 60 days, valid 3 months
+
+PVARA FAQ: the Authority decides a complete NOC application within sixty (60) days — grant with conditions or refusal with written reasons; an NOC is valid for three (3) months and may be extended by up to three (3) more months on application made before expiry. An NOC does not authorize operating: it is not a licence and may be withdrawn if obtained on materially false, misleading or incomplete information.
+
+- **Official page:** [https://pvara.gov.pk/faq](https://pvara.gov.pk/faq)
+- **The page says:** “The Authority within sixty (60) days of receiving a complete application, either grant an NOC subject to conditions, or refuse it with written reasons.” / “An NOC is valid for three (3) months from issuance and may, on application made before expiry and for reasons recorded, be extended for a further period not exceeding three (3) months.” / “An NOC does not constitute a license to carry on any Virtual Asset Service. It is without prejudice to the Authority's full assessment of any subsequent license application and may be withdrawn where it was obtained on the basis of materially false, misleading or incomplete information.”
+- **Checked:** 2026-12-23
+
+### Pakistan: licence decision in 90 days, +60 for complex cases
+
+PVARA FAQ: the Authority decides a complete licence application within ninety (90) days, extendable by up to sixty (60) days for reasons recorded in writing where the application is complex, involves novel risks, or requires consultation with other authorities; before refusing, or imposing a materially adverse condition, the applicant must normally get an opportunity to make representations, and a refused NOC application may be re-submitted once the grounds are addressed.
+
+- **Official page:** [https://pvara.gov.pk/faq](https://pvara.gov.pk/faq)
+- **The page says:** “The Authority will decide a complete application within ninety (90) days.” / “That period may be extended by up to sixty (60) days, for reasons recorded in writing, where the application is complex, involves novel risks, or requires consultation with other competent authorities.” / “Before refusing an application, or imposing any materially adverse condition or limitation, it must give the applicant an opportunity to make representations” / “Where an NOC application is refused, a fresh application may be submitted once the grounds for refusal have been addressed”
+- **Checked:** 2026-12-23
+
+### Pakistan: at least 3 directors, 1/3 independent, prior approval for CEO
+
+PVARA FAQ: a licensee must appoint at least 3 directors; the board must include Independent Directors comprising at least one third (1/3) of the board (unless the Authority specifies otherwise); a proposed director or managing director may not take charge until the Authority approves the appointment, while other Key Individuals do not need prior approval but the VASP must satisfy fit-and-proper requirements for them.
+
+- **Official page:** [https://pvara.gov.pk/faq](https://pvara.gov.pk/faq)
+- **The page says:** “A licensee must appoint at least 3 directors.” / “must comprise at least one third (1/3) of the Board” / “A proposed director or managing director may not assume charge of office until their appointment has been approved by the Authority” / “The appointment of Key Individuals other than the Managing Director and directors does not require the Authority's approval”
+- **Checked:** 2026-12-23
+
+### Pakistan: start-up deadline and one-year dormancy
+
+PVARA FAQ: the Authority may require a licensee to commence business within a period stated in the licence; if it does not, the licensee must promptly notify the Authority, which may vary, suspend or revoke the licence unless an extension is granted for reasons recorded in writing. Ceasing to carry on the licensed Virtual Asset Service for a continuous period of one year (or such other period as the Authority specifies) is a ground for suspension or revocation.
+
+- **Official page:** [https://pvara.gov.pk/faq](https://pvara.gov.pk/faq)
+- **The page says:** “The Authority may require a licensee to commence business within a period stated in the licence.” / “ceasing to carry on the licensed Virtual Asset Service for a continuous period of one year”
+- **Checked:** 2026-12-23
+
 درستیاں اور اپڈیٹس:[چینل جوائن کریں](https://t.me/+5qmNxm6jKDk5Y2Y1)
