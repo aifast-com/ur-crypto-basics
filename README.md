@@ -362,4 +362,44 @@ PVARA FAQ: the Authority may require a licensee to commence business within a pe
 - **The page says:** “The Authority may require a licensee to commence business within a period stated in the licence.” / “ceasing to carry on the licensed Virtual Asset Service for a continuous period of one year”
 - **Checked:** 2026-12-23
 
+### PVARA: public register of licensees
+
+PVARA FAQ: the Authority maintains and publishes an up-to-date public register of licensees; separately, every licensee must publish on its own website its legal name, registered office address in Pakistan, contact details, its license number, and the License Categories and Virtual Asset Services for which it is authorized.
+
+- **Official page:** [https://pvara.gov.pk/faq](https://pvara.gov.pk/faq)
+- **The page says:** “The Authority maintains and publishes an up-to-date public register of licensees in accordance with the Act.” / “every licensee must publish on its own website its legal name, registered office address in Pakistan, contact details, its license number, and the License Categories and Virtual Asset Services for which it is authorized.”
+- **Checked:** 2026-12-24
+
+### PVARA: 100% foreign ownership allowed
+
+PVARA FAQ: yes — a company with 100% foreign shareholding may be incorporated to provide Virtual Asset Services; the Virtual Assets Act, 2026 and the Regulations do not require any Pakistani shareholding or cap foreign ownership, but the applicant must be incorporated in Pakistan under the Companies Act, 2017 and have at least three directors.
+
+- **Official page:** [https://pvara.gov.pk/faq](https://pvara.gov.pk/faq)
+- **The page says:** “Can a company with 100% foreign shareholding for the purposes of providing Virtual Asset Services be incorporated.” / “The Virtual Assets Act, 2026 and the Regulations do not require any Pakistani shareholding or cap foreign ownership.” / “The applicant must be incorporated in Pakistan under the Companies Act, 2017 and have at least three directors.”
+- **Checked:** 2026-12-24
+
+### PVARA: refusal reasons, representations, appeals
+
+PVARA FAQ: the Authority must provide written reasons for a refusal; before refusing an application, or imposing any materially adverse condition or limitation, it must give the applicant an opportunity to make representations (except in urgent cases). Where an NOC application is refused, a fresh application may be submitted once the grounds have been addressed, or reconsideration requested. Any person aggrieved by an order or decision may appeal under Chapter 11 of the Act.
+
+- **Official page:** [https://pvara.gov.pk/faq](https://pvara.gov.pk/faq)
+- **The page says:** “The Authority must provide written reasons.” / “Before refusing an application, or imposing any materially adverse condition or limitation, it must give the applicant an opportunity to make representations, except in urgent cases, where the opportunity to be heard must be given as soon as reasonably practicable afterwards.” / “Any person aggrieved by an order or decision under the Regulations may appeal in accordance with Chapter 11 of the Act and the prescribed Rules.”
+- **Checked:** 2026-12-24
+
+### PVARA: director approval within 30 Business Days
+
+PVARA FAQ: the Authority must notify the licensee of its decision on a director / Controller approval within thirty (30) Business Days of receiving a complete application; if it cannot decide in time because information is awaited, it must notify the reason for delay and the revised expected decision date, and provide an updated status at least every fifteen (15) Business Days until determination.
+
+- **Official page:** [https://pvara.gov.pk/faq](https://pvara.gov.pk/faq)
+- **The page says:** “The Authority must notify the licensee of its decision within thirty (30) Business Days of receiving a complete application.” / “identify the outstanding matter, notify the reason for delay and the revised expected decision date, and provide an updated status at least every fifteen (15) Business Days until determination.”
+- **Checked:** 2026-12-24
+
+### PVARA: sandbox finisher skips NOC
+
+PVARA FAQ: a sandbox participant that successfully completes its testing may apply directly for a licence under Regulation 7 and is not required to obtain a separate NOC; participation in a sandbox does not create an entitlement to a licence.
+
+- **Official page:** [https://pvara.gov.pk/faq](https://pvara.gov.pk/faq)
+- **The page says:** “Where a sandbox participant successfully completes its testing to the satisfaction of the Authority, it may apply directly for a licence under Regulation 7 and is not required to obtain a separate NOC.” / “Participation in a sandbox does not, however, create an entitlement to a licence”
+- **Checked:** 2026-12-24
+
 درستیاں اور اپڈیٹس:[چینل جوائن کریں](https://t.me/+5qmNxm6jKDk5Y2Y1)
